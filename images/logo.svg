@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="brandBorder" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6A817"/>
+      <stop offset="50%" stop-color="#B87333"/>
+      <stop offset="100%" stop-color="#C8321E"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#140E0A" stroke="url(#brandBorder)" stroke-width="3"/>
+  <path d="M32 10C32 10 21 21 21 31C21 37.2 25.9 42 32 42C38.1 42 43 37.2 43 31C43 21 32 10 32 10Z" stroke="#E6A817" stroke-width="3" fill="rgba(230,168,23,0.18)"/>
+  <path d="M32 18V40" stroke="#D89B5B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M15 46C20.5 51 26.2 53.5 32 53.5C37.8 53.5 43.5 51 49 46" stroke="#C8321E" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="32" cy="48.5" r="2.6" fill="#2E7D32"/>
+</svg>
