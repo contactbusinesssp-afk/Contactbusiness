@@ -1,0 +1,99 @@
+:root {
+      --espresso: #140E0A;
+      --cream: #FBF7F0;
+      --turmeric: #E6A817;
+      --chilli: #C8321E;
+      --pudina: #2E7D32;
+      --copper: #B87333;
+    }
+
+    body {
+      background-color: var(--cream);
+      color: #241811;
+      font-family: "Plus Jakarta Sans", Inter, system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Glassmorphic Navbar */
+    .glass-nav {
+      background: rgba(20, 14, 10, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(184, 115, 51, 0.24);
+    }
+
+    /* Subtle Hero Ambient Radial Glow */
+    .hero-bg {
+      background:
+        radial-gradient(circle at 72% 42%, rgba(230, 168, 23, 0.16) 0%, rgba(184, 115, 51, 0.08) 28%, rgba(20, 14, 10, 0) 62%),
+        radial-gradient(circle at 18% 78%, rgba(200, 50, 30, 0.14) 0%, rgba(20, 14, 10, 0) 50%),
+        linear-gradient(155deg, #140E0A 0%, #1C130D 52%, #120B07 100%);
+    }
+
+    /* 3D Perspective Product Card */
+    .product-card-wrap {
+      perspective: 1100px;
+    }
+    .product-card-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+      will-change: transform;
+    }
+    .product-card-3d .card-glow {
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+    .product-card-3d:hover .card-glow {
+      opacity: 1;
+    }
+    .product-card-3d .card-visual {
+      transform: translateZ(26px);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .product-card-3d:hover .card-visual {
+      transform: translateZ(42px) scale(1.04);
+    }
+
+    /* Copper shimmer accent line */
+    .copper-divider {
+      background: linear-gradient(90deg, transparent, #B87333, #E6A817, #B87333, transparent);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F3EAE0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B87333;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #965B24;
+    }
+
+    /* Floating WhatsApp Pulse */
+    @keyframes waPulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); }
+      70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    .wa-pulse {
+      animation: waPulse 2.4s infinite;
+    }
+
+    /* Subtle float for fallback SVG */
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    .animate-gentle-float {
+      animation: gentleFloat 4.2s ease-in-out infinite;
+    }
+
+    /* Hide scrollbar for horizontal category strip on mobile */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
