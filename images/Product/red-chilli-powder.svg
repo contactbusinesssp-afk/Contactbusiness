@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" fill="none">
+  <defs>
+    <radialGradient id="g-red-chilli-powder" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#C8321E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C8321E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pouch-red-chilli-powder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#271B14"/>
+      <stop offset="55%" stop-color="#18100B"/>
+      <stop offset="100%" stop-color="#2E1F16"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="120" cy="100" rx="92" ry="68" fill="url(#g-red-chilli-powder)"/>
+  <ellipse cx="120" cy="166" rx="64" ry="10" fill="rgba(20,14,10,0.16)"/>
+  <circle cx="46" cy="52" r="4" fill="#C8321E" opacity="0.75"/>
+  <circle cx="196" cy="64" r="3.5" fill="#8E1D10" opacity="0.8"/>
+  <circle cx="188" cy="134" r="4.5" fill="#C8321E" opacity="0.65"/>
+  <circle cx="52" cy="132" r="3" fill="#8E1D10" opacity="0.7"/>
+  <path d="M74 28 H166 L176 154 C176 160 171 164 164 164 H76 C69 164 64 160 64 154 L74 28 Z" fill="url(#pouch-red-chilli-powder)" stroke="#D89B5B" stroke-width="1.8"/>
+  <line x1="76" y1="40" x2="164" y2="40" stroke="#D89B5B" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.7"/>
+  <rect x="69" y="54" width="102" height="10" fill="#C8321E"/>
+  <rect x="75" y="64" width="90" height="72" rx="6" fill="#FBF7F0"/>
+  <rect x="79" y="68" width="82" height="64" rx="4" stroke="#B87333" stroke-width="0.8" opacity="0.5"/>
+  <text x="120" y="84" text-anchor="middle" fill="#B87333" font-family="sans-serif" font-size="7.5" font-weight="700" letter-spacing="1.4">A.J PRODUCTS</text>
+  <line x1="94" y1="90" x2="146" y2="90" stroke="#C8321E" stroke-width="1.4"/>
+  <text x="120" y="106" text-anchor="middle" fill="#140E0A" font-family="Georgia, serif" font-size="8.5" font-weight="700">Red Chilli Powder</text>
+  <text x="120" y="121" text-anchor="middle" fill="#C8321E" font-family="sans-serif" font-size="7" font-weight="700">100% NATURAL</text>
+  <path d="M148 150 C148 162 162 167 176 167 C190 167 204 162 204 150 Z" fill="#B87333"/>
+  <path d="M153 150 Q176 132 199 150 Z" fill="#C8321E"/>
+  <circle cx="176" cy="144" r="2.2" fill="#8E1D10"/>
+</svg>
